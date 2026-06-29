@@ -1,0 +1,19 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:flashsale;MODE=PostgreSQL;DB_CLOSE_DELAY=-1;DATABASE_TO_UPPER=false
+    username: sa
+    password:
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+  kafka:
+    bootstrap-servers: localhost:19092
+    admin:
+      auto-create: false
+  cache:
+    type: none
+app:
+  kafka:
+    enabled: false
+  order:
+    payment-timeout: PT2M
